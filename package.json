@@ -1,5 +1,5 @@
 {
-  "name": "next-1626-ts7-rc-build-repro",
+  "name": "next-1626-ts7-build-repro",
   "private": true,
   "scripts": {
     "build": "next build"
